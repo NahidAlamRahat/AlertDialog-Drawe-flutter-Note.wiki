@@ -1,6 +1,6 @@
 ![image error](https://www.tutlane.com/images/android/android_alertdialog_example_diagram.png)
 
-``
+````dart
 MyAlertDialog (context ){
 
     return showDialog(
@@ -37,4 +37,4 @@ MyAlertDialog (context ){
   }
   //===============================end AlertDialog========================
 
-``
+````
