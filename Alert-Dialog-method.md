@@ -1,7 +1,7 @@
 ![image error](https://www.tutlane.com/images/android/android_alertdialog_example_diagram.png)
 
 ````dart
-MyAlertDialog (context ){
+  MyAlertDialog (context , {required String title, required String message}){
 
     return showDialog(
       context: context,
@@ -12,10 +12,10 @@ MyAlertDialog (context ){
                 children: [
                   Icon(Icons.add_alert), // বামপাশে আইকন
                   SizedBox(width: 8), // আইকন ও টেক্সটের মধ্যে স্পেস
-                  Text('Exit Alert!'), // শিরোনাম
+                  Text(title), // শিরোনাম
                 ],
               ),
-              content: Text('Are you sure you want to exit this app?'),
+              content: Text(message),
               actions: [
                 TextButton(
                     onPressed: (){
